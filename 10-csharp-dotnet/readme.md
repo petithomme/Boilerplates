@@ -20,6 +20,14 @@ dotnet publish/Starter.dll
 ```
 
 The published application requires the .NET 10 runtime on the destination machine.
-No external NuGet packages are needed.
+The application itself needs no external NuGet packages; the tests use xUnit.
 
 [Framework documentation](https://learn.microsoft.com/en-us/dotnet/core/tutorials/with-visual-studio-code).
+
+## Tests
+
+The single xUnit test checks `Greeting.Create`. The first run restores the test-only NuGet packages automatically.
+
+```sh
+dotnet test tests/Starter.Tests.csproj
+```

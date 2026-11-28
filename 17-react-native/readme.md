@@ -12,7 +12,8 @@ Scan the QR code with the matching [Expo Go](https://expo.dev/go) app on Android
 or iOS. The computer and phone must be on the same network. A local browser
 preview is also available with `npm run web` at http://localhost:8081/.
 
-`App.tsx` is a single counter screen using React state and native UI components.
+`App.tsx` is a single counter screen using React’s `useReducer` and native UI
+components. `counter.ts` holds the state transitions.
 `index.ts` registers it with Expo. `app.json` holds the app name and identifiers.
 No routing, backend, account, or database is needed. State resets when the app reloads.
 
@@ -32,3 +33,11 @@ These native builds are separate from the web export.
 
 `package-lock.json` pins dependencies. Stop the development server with Ctrl+C.
 [Expo setup](https://docs.expo.dev/get-started/set-up-your-environment/).
+
+## Tests
+
+After `npm ci`, Node’s built-in test runner checks increment, decrement, and reset in `counter.ts`. This is a state unit test; it needs no emulator or browser.
+
+```sh
+npm test
+```

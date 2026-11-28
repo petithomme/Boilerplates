@@ -226,6 +226,7 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
+  minitest (~> 6.1)
   puma (~> 7.0)
   rails (~> 8.1.0)
 

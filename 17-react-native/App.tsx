@@ -1,9 +1,10 @@
-import { useState } from 'react';
+import { useReducer } from 'react';
+import { counterReducer } from './counter';
 import { StatusBar } from 'expo-status-bar';
 import { Button, StyleSheet, Text, View } from 'react-native';
 
 export default function App() {
-  const [count, setCount] = useState(0);
+  const [count, dispatch] = useReducer(counterReducer, 0);
 
   return (
     <View style={styles.screen}>
@@ -13,9 +14,9 @@ export default function App() {
         <Text style={styles.subtitle}>Hello, world!</Text>
         <Text accessibilityLiveRegion="polite" style={styles.count}>Count: {count}</Text>
         <View style={styles.buttons}>
-          <Button title="Increase" onPress={() => setCount(value => value + 1)} />
-          <Button title="Decrease" onPress={() => setCount(value => value - 1)} />
-          <Button title="Reset" onPress={() => setCount(0)} />
+          <Button title="Increase" onPress={() => dispatch('increment')} />
+          <Button title="Decrease" onPress={() => dispatch('decrement')} />
+          <Button title="Reset" onPress={() => dispatch('reset')} />
         </View>
       </View>
     </View>

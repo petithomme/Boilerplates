@@ -80,3 +80,32 @@ Use port 4200 for Angular. To use an installed Google Chrome instead of download
 Chromium, skip the browser install and set `BROWSER_CHANNEL=chrome` for the last
 command. This helper checks counter actions, derived values, keyboard controls,
 reload behavior, and mobile layout. It is not a dependency of the starters.
+
+## Tests
+
+Each starter includes a small unit or widget test example. Install its dependencies
+as described in its README, then run the command below from that starter’s folder.
+Existing Flutter and Kotlin tests are retained.
+
+| Starter folder | Test command |
+|---|---|
+| `01-node-express` | `npm test` |
+| `02-node-express-graphql` | `npm test` |
+| `03-java-spring-boot` | `mvn test` |
+| `04-python-fastapi` | `python -m unittest discover -s tests -v` |
+| `05-python-django` | `python manage.py test` |
+| `06-php-laravel` | `composer test` |
+| `07-php-symfony` | `composer test` |
+| `08-rust-tokio` | `cargo test --locked` |
+| `09-go-gin` | `go test ./...` |
+| `10-csharp-dotnet` | `dotnet test tests/Starter.Tests.csproj` |
+| `11-csharp-aspnet` | `dotnet test tests/Starter.Tests.csproj` |
+| `12-ruby-rails` | `bundle exec ruby -Itest test/hello_controller_test.rb` |
+| `13-react-zustand` | `npm test` |
+| `14-angular-ngrx` | `npm test` |
+| `15-vue-pinia` | `npm test` |
+| `16-openfl` | `haxe test.hxml` |
+| `17-react-native` | `npm test` |
+| `18-flutter` | `flutter test` |
+| `19-kotlin-multiplatform` | `./gradlew allTests` |
+| `20-kotlin-quarkus` | `./mvnw -Dtest=GreetingResourceUnitTest test` |

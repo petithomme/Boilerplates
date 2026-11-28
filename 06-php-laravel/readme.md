@@ -15,7 +15,8 @@ php artisan serve
 
 Open http://localhost:8000/ or http://localhost:8000/health.
 
-`routes/web.php` defines the JSON routes. `bootstrap/app.php` configures Laravel.
+`routes/web.php` defines the JSON routes; `app/Http/Controllers/HelloController.php`
+returns the greeting. `bootstrap/app.php` configures Laravel.
 Sessions and cache use files; queues run synchronously. No database setup is
 needed. Laravel supplies default config; `php artisan config:publish` can copy
 config files into `config/` when you need to customize them.
@@ -28,3 +29,11 @@ Before deployment, set `APP_ENV=production` and `APP_DEBUG=false`.
 On Windows cmd, use `copy .env.example .env` instead of `cp`.
 
 [Framework documentation](https://laravel.com/docs/13.x).
+
+## Tests
+
+After `composer install`, PHPUnit checks the greeting controller directly. No server or database is needed.
+
+```sh
+composer test
+```

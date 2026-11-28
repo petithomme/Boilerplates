@@ -34,3 +34,11 @@ Change the development port with `npm run dev -- --port 4201`. Stop with Ctrl+C.
 or database is needed. Edit `src/styles.css` for styling.
 
 [Angular](https://angular.dev/) · [NgRx Store](https://ngrx.io/guide/store).
+
+## Tests
+
+After `npm ci`, Node’s built-in test runner checks the NgRx reducer’s increment action and verifies that it preserves the previous state. No browser is needed.
+
+```sh
+npm test
+```

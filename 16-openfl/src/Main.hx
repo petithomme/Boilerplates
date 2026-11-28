@@ -7,7 +7,7 @@ import openfl.text.TextField;
 import openfl.text.TextFormat;
 
 class Main extends Sprite {
-    private var count:Int = 0;
+    private var model = new Counter();
     private var content = new Sprite();
     private var counter:TextField;
 
@@ -17,8 +17,14 @@ class Main extends Sprite {
         label("OpenFL Starter", 0, 32);
         label("Hello, world!", 52, 20);
         counter = label("Count: 0", 100, 28);
-        button("Increase", 160, () -> update(count + 1));
-        button("Reset", 220, () -> update(0));
+        button("Increase", 160, () -> {
+            model.increment();
+            update();
+        });
+        button("Reset", 220, () -> {
+            model.reset();
+            update();
+        });
         if (stage != null) initialize();
         else addEventListener(Event.ADDED_TO_STAGE, initialize);
     }
@@ -34,9 +40,8 @@ class Main extends Sprite {
         content.y = Math.max(20, (stage.stageHeight - 270) / 2);
     }
 
-    private function update(value:Int):Void {
-        count = value;
-        counter.text = 'Count: $count';
+    private function update():Void {
+        counter.text = 'Count: ${model.count}';
     }
 
     private function label(text:String, y:Float, size:Int):TextField {

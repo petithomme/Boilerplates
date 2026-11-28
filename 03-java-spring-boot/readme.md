@@ -24,3 +24,11 @@ Set `PORT` to change port 8080, for example `PORT=8081 mvn spring-boot:run`.
 Dependencies are downloaded automatically by Maven. Stop with Ctrl+C.
 
 [Framework documentation](https://docs.spring.io/spring-boot/).
+
+## Tests
+
+The single JUnit test calls `HelloController` directly; it does not start Spring or a server.
+
+```sh
+mvn test
+```

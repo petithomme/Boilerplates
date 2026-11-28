@@ -36,3 +36,11 @@ Change the example app identifiers in `android/app/build.gradle.kts` and the iOS
 Runner project before distributing your app. Generated SDK paths and build output
 are ignored. The checked-in platform wrappers are source; keep them when copying.
 Stop a running app with `q` or Ctrl+C.
+
+## Tests
+
+The existing single widget test in `test/widget_test.dart` checks the counter buttons. It runs without a device or browser.
+
+```sh
+flutter test
+```

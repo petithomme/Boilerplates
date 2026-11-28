@@ -13,9 +13,7 @@ func main() {
 	if err := router.SetTrustedProxies(nil); err != nil {
 		log.Fatal(err)
 	}
-	router.GET("/", func(c *gin.Context) {
-		c.JSON(http.StatusOK, gin.H{"message": "Hello, world!"})
-	})
+	router.GET("/", hello)
 	router.GET("/health", func(c *gin.Context) {
 		c.JSON(http.StatusOK, gin.H{"status": "ok"})
 	})
@@ -26,4 +24,8 @@ func main() {
 	if err := router.Run(":" + port); err != nil {
 		log.Fatal(err)
 	}
+}
+
+func hello(c *gin.Context) {
+	c.JSON(http.StatusOK, gin.H{"message": "Hello, world!"})
 }

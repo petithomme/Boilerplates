@@ -21,3 +21,11 @@ Stop with Ctrl+C. On Windows, activate with `.venv\Scripts\activate` (cmd)
 or `.venv\Scripts\Activate.ps1` (PowerShell); use `python` if `python3` is unavailable.
 
 [Framework documentation](https://fastapi.tiangolo.com/).
+
+## Tests
+
+With the virtual environment active, run the single async handler test using Python’s built-in `unittest`.
+
+```sh
+python -m unittest discover -s tests -v
+```

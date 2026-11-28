@@ -6,3 +6,6 @@ rust-version = "1.85"
 
 [dependencies]
 tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal", "time"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["test-util"] }

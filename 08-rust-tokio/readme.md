@@ -24,3 +24,11 @@ resolved dependencies. Check formatting with `cargo fmt -- --check` and lint
 with `cargo clippy --locked -- -D warnings`.
 
 [Framework documentation](https://tokio.rs/tokio/tutorial).
+
+## Tests
+
+The single test checks the heartbeat interval using Tokio’s virtual clock, so it does not wait five seconds.
+
+```sh
+cargo test --locked
+```

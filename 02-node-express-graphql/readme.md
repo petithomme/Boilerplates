@@ -34,6 +34,15 @@ curl http://localhost:3000/graphql \
 ```
 
 Expected result: `{"data":{"hello":"Hello, Alice!"}}`.
-The schema and resolver are in `src/app.ts`; `graphql-http` handles the protocol.
+The schema is in `src/app.ts` and the resolver is in `src/resolvers.ts`;
+`graphql-http` handles the protocol.
 
 [Framework documentation](https://github.com/graphql/graphql-http#with-express).
+
+## Tests
+
+The single test checks the greeting resolver in `src/resolvers.ts` with and without a name.
+
+```sh
+npm test
+```

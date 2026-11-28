@@ -26,3 +26,11 @@ npm start
 port 3000, for example `PORT=3001 npm run dev`. Stop with Ctrl+C.
 
 [Framework documentation](https://expressjs.com/).
+
+## Tests
+
+The single test calls `src/handlers.ts` directly and checks its JSON response.
+
+```sh
+npm test
+```

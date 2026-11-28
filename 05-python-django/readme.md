@@ -29,3 +29,11 @@ On Windows, activate with `.venv\Scripts\activate` (cmd) or
 `.venv\Scripts\Activate.ps1` (PowerShell); use `python` if `python3` is unavailable.
 
 [Framework documentation](https://docs.djangoproject.com/en/5.2/).
+
+## Tests
+
+With the virtual environment active, run the single view test. It uses `SimpleTestCase` and needs no database.
+
+```sh
+python manage.py test
+```

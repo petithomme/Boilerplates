@@ -22,9 +22,17 @@ python3 -m http.server 8080 --directory Export/html5/bin
 ```
 
 Open http://localhost:8080/. Deploy `Export/html5/bin/` to a static web host.
-`src/Main.hx` contains the entire example: drawing, text, click events, and resize
-handling. `project.xml` selects the entry point, window settings, and dependency
+`src/Main.hx` handles drawing, text, click events, and resizing.
+`src/Counter.hx` holds the counter state. `project.xml` selects the entry point, window settings, and dependency
 versions. The counter is in memory and resets on reload. No assets are required.
 
 HTML5 is the default documented target. Native targets require additional SDKs;
 see [Lime platform setup](https://lime.openfl.org/docs/home/).
+
+## Tests
+
+The single test checks `src/Counter.hx` using Haxe’s interpreter. It needs only Haxe, with no browser or OpenFL runtime.
+
+```sh
+haxe test.hxml
+```

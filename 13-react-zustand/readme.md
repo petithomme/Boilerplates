@@ -31,3 +31,11 @@ Change the development port with `npm run dev -- --port 5174`. Stop with Ctrl+C.
 or database is needed. Edit `src/styles.css` for styling.
 
 [React](https://react.dev/) · [Zustand](https://zustand.docs.pmnd.rs/).
+
+## Tests
+
+After `npm ci`, Node’s built-in test runner checks the real Zustand store’s increment action. No browser is needed.
+
+```sh
+npm test
+```

@@ -32,3 +32,11 @@ Change the development port with `npm run dev -- --port 5174`. Stop with Ctrl+C.
 or database is needed. Edit `src/styles.css` for styling.
 
 [Vue](https://vuejs.org/) · [Pinia](https://pinia.vuejs.org/).
+
+## Tests
+
+After `npm ci`, Node’s built-in test runner checks the Pinia store’s increment action and derived double value. No browser is needed.
+
+```sh
+npm test
+```

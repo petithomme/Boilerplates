@@ -1,6 +1,7 @@
 import express from "express";
 import { buildSchema } from "graphql";
 import { createHandler } from "graphql-http/lib/use/express";
+import { rootValue } from "./resolvers.js";
 
 export const app = express();
 app.disable("x-powered-by");
@@ -15,7 +16,5 @@ const schema = buildSchema(`
 
 app.all("/graphql", createHandler({
   schema,
-  rootValue: {
-    hello: ({ name }: { name?: string | null }) => `Hello, ${name ?? "world"}!`,
-  },
+  rootValue,
 }));

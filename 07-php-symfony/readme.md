@@ -1,7 +1,8 @@
 # PHP + Symfony
 
-Requires PHP 8.2+ and Composer 2, with ctype, iconv, session, SimpleXML, and
-tokenizer enabled. Uses Symfony 7.4 LTS.
+Requires PHP 8.2+ and Composer 2, with ctype, DOM/XML, iconv, mbstring, session,
+SimpleXML, tokenizer, and XMLWriter enabled (including PHPUnit requirements).
+Uses Symfony 7.4 LTS. Composer checks the required extensions.
 
 Run these commands from this folder:
 
@@ -25,3 +26,11 @@ Copy `.env.example` only on first setup. For deployment, set `APP_ENV=prod`,
 On Windows cmd, use `copy .env.example .env` instead of `cp`.
 
 [Framework documentation](https://symfony.com/doc/7.4/index.html).
+
+## Tests
+
+After `composer install`, PHPUnit checks the greeting controller directly. No server or database is needed.
+
+```sh
+composer test
+```

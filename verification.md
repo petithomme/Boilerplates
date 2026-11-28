@@ -100,3 +100,47 @@ locked in `pubspec.lock`; Kotlin's Node test dependencies are in
 kept outside the repository, except ignored local build output during testing.
 Kotlin Multiplatform also passed `./gradlew build runJvm jsNodeProductionRun`
 as one invocation; its Gradle-managed Node runtime was 24.16.0.
+
+## Unit test additions
+
+Verified on 2026-11-28: all 20 starters have passing test examples. One unit test
+was added to each of the 18 starters that lacked one. Flutter's existing widget
+test, Kotlin Multiplatform's two shared unit tests, and Quarkus's three HTTP
+tests were preserved. Test commands are listed in each `readme.md` and in the
+root README. Install the starter's dependencies before running its tests.
+
+| Starter | Runner | Result |
+|---|---|---|
+| Express + TypeScript | Node test runner through tsx | PASS: 1 unit test |
+| Express + GraphQL | Node test runner through tsx | PASS: 1 resolver unit test |
+| Spring Boot | JUnit via Maven | PASS: 1 controller unit test |
+| FastAPI | Python unittest | PASS: 1 async handler unit test |
+| Django | Django SimpleTestCase | PASS: 1 view unit test, no database |
+| Laravel | PHPUnit 12.5 | PASS: 1 controller unit test |
+| Symfony | PHPUnit 11.5 | PASS: 1 controller unit test |
+| Tokio | Cargo / Tokio test runtime | PASS: 1 timer unit test with virtual time |
+| Gin | Go testing | PASS: 1 handler unit test |
+| .NET console | xUnit | PASS: 1 greeting unit test |
+| ASP.NET Core | xUnit | PASS: 1 endpoint unit test |
+| Rails | Minitest | PASS: 1 controller unit test |
+| React + Zustand | Node test runner | PASS: 1 store unit test |
+| Angular + NgRx | Node test runner | PASS: 1 reducer unit test |
+| Vue + Pinia | Node test runner | PASS: 1 store unit test |
+| OpenFL | Haxe interpreter | PASS: 1 counter unit test |
+| React Native | Node test runner | PASS: 1 counter reducer unit test |
+| Flutter | flutter_test | PASS: 1 existing widget test |
+| Kotlin Multiplatform | kotlin.test / Gradle | PASS: 2 existing tests on each of JVM and Node.js |
+| Kotlin + Quarkus | JUnit / Maven | PASS: 1 new unit test plus 3 existing HTTP tests |
+
+This totals **26 passing test executions**, including both Kotlin Multiplatform
+targets and the three retained Quarkus HTTP tests. The new unit tests do not
+require a running server, external database, browser, or mobile emulator.
+Test runs used the environments above, except Spring Boot's unit test used
+local JDK 25.0.4 and Maven 3.9.12. The Composer lock updates add development
+dependencies without changing existing runtime package versions.
+
+The modified Express apps, Angular app, OpenFL app, and React Native app also
+passed their builds. The C# test runs compiled both applications. OpenFL and
+React Native additionally passed local Chrome counter-interaction checks after
+their state logic was extracted for testing. Native mobile builds were not
+repeated for this test addition.

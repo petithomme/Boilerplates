@@ -24,10 +24,19 @@ java -jar target/quarkus-app/quarkus-run.jar
 ```
 
 Keep the whole `target/quarkus-app/` folder together when copying the built app;
-the runner JAR loads dependencies from its sibling directories. The three tests
-start Quarkus and check the greeting, health, and an unknown route.
+the runner JAR loads dependencies from its sibling directories. Three HTTP tests
+start Quarkus and check the greeting, health, and an unknown route; one additional
+unit test checks the greeting resource directly.
 
 Use `QUARKUS_HTTP_PORT=8081 ./mvnw quarkus:dev` to change the port. The server
 binds to loopback by default; set `QUARKUS_HTTP_HOST=0.0.0.0` when appropriate
 for a container or remote access. The first build downloads Maven and dependencies.
 [Quarkus Kotlin guide](https://quarkus.io/guides/kotlin).
+
+## Tests
+
+The single plain JUnit test calls `GreetingResource` directly without starting Quarkus. Run `./mvnw test` for this test plus the three existing HTTP tests.
+
+```sh
+./mvnw -Dtest=GreetingResourceUnitTest test
+```

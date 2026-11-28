@@ -26,3 +26,11 @@ Set `PORT` to change port 8080, for example `PORT=8081 go run .`.
 Run `go vet ./...` for static checks. Stop with Ctrl+C.
 
 [Framework documentation](https://gin-gonic.com/en/docs/).
+
+## Tests
+
+The single test uses Go’s built-in test runner and an in-memory response recorder to check the greeting handler.
+
+```sh
+go test ./...
+```

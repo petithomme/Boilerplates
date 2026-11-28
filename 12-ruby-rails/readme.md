@@ -25,3 +25,11 @@ with `gem install bundler`. For production, set `RAILS_ENV=production` and a
 private `SECRET_KEY_BASE` (generate one with `bundle exec rails secret`).
 
 [Framework documentation](https://guides.rubyonrails.org/api_app.html).
+
+## Tests
+
+After `bundle install`, the single Minitest test checks what the greeting controller renders, without starting a server.
+
+```sh
+bundle exec ruby -Itest test/hello_controller_test.rb
+```

@@ -29,3 +29,11 @@ internet access for Gradle, Kotlin, Node, and test dependencies.
 This is a shared-code foundation with no UI. Android/iOS targets and mobile
 app shells can be added when needed; they are not configured in this starter.
 [Kotlin Multiplatform](https://kotlinlang.org/docs/multiplatform/get-started.html).
+
+## Tests
+
+The existing two unit tests in `src/commonTest/` check default and named greetings on both JVM and JavaScript (four test executions).
+
+```sh
+./gradlew allTests
+```
