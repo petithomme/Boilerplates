@@ -1,0 +1,14 @@
+<main>
+  <h1>Angular + NgRx</h1>
+  <p>A small counter with shared state. Make it your own.</p>
+  <section class="counter" aria-label="Counter example">
+    <output class="count" aria-label="Count" aria-live="polite">{{ count() }}</output>
+    <div class="controls">
+      <button type="button" (click)="decrement()">Decrease</button>
+      <button type="button" (click)="increment()">Increase</button>
+      <button type="button" (click)="reset()">Reset</button>
+    </div>
+    <p>Double: <output aria-label="Double count">{{ doubleCount() }}</output></p>
+  </section>
+  <p class="hint">State resets when you reload the page.</p>
+</main>
