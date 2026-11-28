@@ -1,0 +1,9 @@
+/.bundle/
+/vendor/bundle/
+/log/*
+!/log/.gitkeep
+/tmp/*
+!/tmp/.gitkeep
+.env
+/config/credentials*.yml.enc
+/config/master.key

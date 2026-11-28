@@ -1,0 +1,47 @@
+# Boilerplates
+
+Twelve independent, minimal project starters. Copy one folder into your new
+project, enter it, and follow its `readme.md`. Each folder includes its own
+configuration and ignore rules; none depends on another starter.
+
+| # | Starter | Requirements | Default URL |
+|---|---|---|---|
+| 1 | [Node.js + TypeScript + Express](01-node-express/readme.md) | Node.js 22+, npm | localhost:3000 |
+| 2 | [Express + TypeScript + GraphQL](02-node-express-graphql/readme.md) | Node.js 22+, npm | localhost:3000/graphql |
+| 3 | [Java + Spring Boot](03-java-spring-boot/readme.md) | JDK 21+, Maven 3.6.3+ | localhost:8080 |
+| 4 | [Python + FastAPI](04-python-fastapi/readme.md) | Python 3.12+ | localhost:8000 |
+| 5 | [Python + Django](05-python-django/readme.md) | Python 3.12+ | localhost:8000 |
+| 6 | [PHP + Laravel](06-php-laravel/readme.md) | PHP 8.3+, Composer 2 | localhost:8000 |
+| 7 | [PHP + Symfony](07-php-symfony/readme.md) | PHP 8.2+, Composer 2 | localhost:8000 |
+| 8 | [Rust + Tokio](08-rust-tokio/readme.md) | Rust 1.85+, Cargo | Console |
+| 9 | [Go + Gin](09-go-gin/readme.md) | Go 1.25+ | localhost:8080 |
+| 10 | [C# + .NET](10-csharp-dotnet/readme.md) | .NET 10 SDK | Console |
+| 11 | [C# + ASP.NET Core](11-csharp-aspnet/readme.md) | .NET 10 SDK | localhost:5000 |
+| 12 | [Ruby on Rails](12-ruby-rails/readme.md) | Ruby 3.4+, Bundler 2.6+ | localhost:3000 |
+
+Every web app serves `GET /` with `{"message":"Hello, world!"}` and `GET /health`
+with `{"status":"ok"}`. The GraphQL starter also exposes a `hello` query; FastAPI
+provides interactive docs at `/docs`. Django uses a local SQLite database;
+none of the starters needs an external database service.
+
+Install the required language tools first; the first dependency installation
+needs internet access. Run one starter at a time, or change its port as explained
+in its README. Commands assume a POSIX shell unless Windows alternatives are shown.
+These are local development defaults, with no authentication or application-specific
+features. Set private secrets and deployment settings when building your project.
+
+Copy only source/configuration files, including dotfiles and lockfiles. Exclude
+generated `node_modules`, `.venv`, `vendor`, `target`, `bin`/`obj` build output,
+`.bundle`, and local secrets. Keep the source `bin/rails` and `bin/console` scripts.
+
+All twelve starters were built or checked and run successfully; see
+[verification.md](verification.md) for commands and environment details.
+To check a running web starter from this repository root:
+
+```sh
+python3 scripts/smoke.py http://localhost:3000
+```
+
+Use its actual port. Add `--graphql` for the GraphQL starter or `--fastapi` for
+FastAPI to check their additional endpoints. The script only needs Python's
+standard library and is optional; copied starters do not depend on it.
