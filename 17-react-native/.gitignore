@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+dist-native/
+android/
+ios/
+.env
+.env.*
+*.tsbuildinfo
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "React Native Starter",
+    "slug": "react-native-starter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.example.reactnativestarter" },
+    "android": { "package": "com.example.reactnativestarter" },
+    "web": { "bundler": "metro", "output": "single" }
+  }
+}

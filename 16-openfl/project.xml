@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+  <meta title="OpenFL Starter" package="com.example.openflstarter" version="1.0.0" />
+  <app main="Main" file="OpenFLStarter" path="Export" />
+  <window width="800" height="600" background="#f3f4f6" fps="60" />
+  <source path="src" />
+  <haxelib name="lime" version="8.3.2" />
+  <haxelib name="openfl" version="9.5.2" />
+</project>

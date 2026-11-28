@@ -1,6 +1,6 @@
 # Boilerplates
 
-Fifteen independent, minimal project starters. Copy one folder into your new
+Twenty independent, minimal project starters. Copy one folder into your new
 project, enter it, and follow its `readme.md`. Each folder includes its own
 configuration and ignore rules; none depends on another starter.
 
@@ -21,6 +21,11 @@ configuration and ignore rules; none depends on another starter.
 | 13 | [React + Zustand](13-react-zustand/readme.md) | Node.js 24+, npm | localhost:5173 |
 | 14 | [Angular + NgRx](14-angular-ngrx/readme.md) | Node.js 24.15+ (24.x) or 26+, npm | localhost:4200 |
 | 15 | [Vue + Pinia](15-vue-pinia/readme.md) | Node.js 24+, npm | localhost:5173 |
+| 16 | [Haxe + OpenFL](16-openfl/readme.md) | Haxe 4.3.7+, Neko, Haxelib | Browser (HTML5) |
+| 17 | [React Native + Expo](17-react-native/readme.md) | Node.js 24.3+ (24.x) or 26+, npm | Expo Go / localhost:8081 |
+| 18 | [Flutter](18-flutter/readme.md) | Flutter 3.50.1+ (Dart 3.14+) | Chrome / Android / iOS |
+| 19 | [Kotlin Multiplatform](19-kotlin-multiplatform/readme.md) | JDK 21+; Gradle wrapper included | JVM and Node.js consoles |
+| 20 | [Kotlin + Quarkus](20-kotlin-quarkus/readme.md) | JDK 21+; Maven wrapper included | localhost:8080 |
 
 Every backend web app serves `GET /` with `{"message":"Hello, world!"}` and `GET /health`
 with `{"status":"ok"}`. The GraphQL starter also exposes a `hello` query; FastAPI
@@ -31,6 +36,12 @@ The three frontend apps demonstrate shared counter state, actions, and a derived
 double value. They run independently of the backend starters and build into
 static files. Laravel and Django are already available in folders 6 and 5.
 
+OpenFL, React Native, and Flutter provide small counter screens. OpenFL targets
+HTML5 by default; React Native uses Expo, and Flutter includes Android, iOS, and
+web project files. Native mobile builds need their platform SDKs. Kotlin
+Multiplatform shares a greeting between JVM and JavaScript console apps; it has
+no mobile UI or Android/iOS targets. Quarkus is a Kotlin JSON backend.
+
 Install the required language tools first; the first dependency installation
 needs internet access. Run one starter at a time, or change its port as explained
 in its README. Commands assume a POSIX shell unless Windows alternatives are shown.
@@ -40,9 +51,13 @@ features. Set private secrets and deployment settings when building your project
 Copy only source/configuration files, including dotfiles and lockfiles. Exclude
 generated `node_modules`, `.venv`, `vendor`, `target`, `bin`/`obj` build output,
 `.bundle`, and local secrets. Keep the source `bin/rails` and `bin/console` scripts.
+Also exclude `Export`, `.dart_tool`, `.gradle`, `.kotlin`, `.expo`, and generated
+`build` directories. Keep the Gradle/Maven wrapper scripts, wrapper JARs,
+Flutter platform projects, and package lockfiles.
 
-All fifteen starters were built or checked and run successfully; see
-[verification.md](verification.md) for commands and environment details.
+See [verification.md](verification.md) for build commands, runtime checks, and
+platforms that were not tested. A browser check does not verify an iOS or Android
+device build.
 To check a running backend starter from this repository root:
 
 ```sh
